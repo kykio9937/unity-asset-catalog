@@ -6,3 +6,5 @@
 .detailhead{position:sticky;top:0;background:#19202bf5;backdrop-filter:blur(12px);z-index:6}.detailhead h2{max-width:920px}.detailhead p{line-height:1.6}
 
 #settings,#settingsDialog,#copyPath,.offlineOnly{display:none!important}.webNote{color:#a8bfd9;font-size:12px;line-height:1.8;margin-top:12px}.siteFooter{padding:22px 4vw;border-top:1px solid #303b4d;color:#a6b3c6;font-size:12px}
+
+.downloadPanel{border:1px solid #42678b;border-radius:10px;padding:18px;background:#142437}.downloadPanel .kv{margin:14px 0}.downloadPanel a.button{text-decoration:none;display:inline-block;background:#c1dcff;color:#122b47}.shareCode{font-family:Consolas,monospace;font-size:20px;letter-spacing:3px;color:#c2ddff}
