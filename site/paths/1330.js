@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1330]=["Assets/Blink/Spark/Plugins/Spellbooks/Editor/Icons/SpellbooksIcon.png","Assets/Blink/Spark/Plugins/Spellbooks/Runtime/UI Prefabs/SpellbookPanel.prefab","Assets/Blink/Spark/Plugins/Spellbooks/Runtime/UI Prefabs/SpellbookAbilitySlot.prefab","Assets/Blink/Spark/Plugins/Spellbooks/Runtime/UI Prefabs/SpellbookSlot.prefab"];

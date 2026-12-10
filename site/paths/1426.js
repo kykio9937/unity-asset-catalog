@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1426]=["Assets/XenoraUF/Resources/Sky/TwilightSky.exr","Assets/XenoraUF/Resources/Materials/TwilightSky.mat","Assets/XenoraUF/Scene/XenoraForge.unity"];

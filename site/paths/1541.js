@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1541]=["Assets/Plawius-NonConvexCollider/Editor/Gizmos/NonConvexColliderAsset Icon.png","Assets/Plawius-NonConvexCollider/RuntimeDemo/RuntimeTestScene.unity"];

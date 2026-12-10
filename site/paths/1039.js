@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1039]=["Assets/Animo/65- AA.Basic.Standing.animation.package/Model/Basic Standing.fbx","Assets/Animo/65- AA.Basic.Standing.animation.package/Scene/Demo.unity","Assets/Animo/65- AA.Basic.Standing.animation.package/Prefab/Basic Standing.prefab"];

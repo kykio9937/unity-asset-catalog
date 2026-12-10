@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1314]=["Assets/XWizardGames/Emerald AI 2025 MP/Scenes/Netick/Melee Combat Demo Netick.unity","Assets/XWizardGames/Emerald AI 2025 MP/Scenes/Mirror/Melee Combat Demo Mirror.unity"];

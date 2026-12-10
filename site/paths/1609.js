@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1609]=["Assets/Plugins/Kronnect/ShaderControl/Demo/Resources/Blue.mat","Assets/Plugins/Kronnect/ShaderControl/Demo/Resources/Green.mat","Assets/Plugins/Kronnect/ShaderControl/Demo/Resources/ChromaScreen.mat","Assets/Plugins/Kronnect/ShaderControl/Demo/Resources/Red.mat","Assets/Plugins/Kronnect/ShaderControl/Demo/Demo.unity"];

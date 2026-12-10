@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1695]=["Packages/com.distantlands.cozy.blocks/Editor/Resources/Icons/Modules/Eclipse.png"];

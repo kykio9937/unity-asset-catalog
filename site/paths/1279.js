@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1279]=["Assets/Plugins/CrystalSave/Modules/GameCreator2/Packages/Prefabs/SpherePoolGC2.prefab"];

@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1619]=["Assets/Plugins/Pixel Crushers/Dialogue System Addon for OpenAI/Demo/Runtime Demo.unity"];

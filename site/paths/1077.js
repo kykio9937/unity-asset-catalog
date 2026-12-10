@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1077]=["Assets/DoubleL/EasyFBXAnimationsSettings/Documentation.txt","Assets/DoubleL/EasyFBXAnimationsSettings","Assets/DoubleL/EasyFBXAnimationsSettings/Easy FBX Anim Modifier.dll","Assets/DoubleL/EasyFBXAnimationsSettings/WeaponBoneRetargeter.cs"];

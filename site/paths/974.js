@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[974]=["Assets/FronkonGames/Retro/ASCII/Demo/Material/Green.mat","Assets/FronkonGames/Retro/ASCII/Demo/Material/Blue.mat","Assets/FronkonGames/Retro/ASCII/Demo/Material/Red.mat","Assets/FronkonGames/Retro/ASCII/Demo/ASCIIDemo.unity"];

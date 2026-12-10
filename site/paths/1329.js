@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1329]=["Assets/Blink/Spark/Plugins/Currency/Editor/Icons/CurrencyIcon.png"];

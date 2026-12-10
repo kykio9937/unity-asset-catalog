@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1476]=["Assets/Chroma/Demos/[Quickstart]/Brush Strokes.png","Assets/Chroma/Demos/[Quickstart]/[Chroma] Quickstart.unity"];

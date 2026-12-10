@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[228]=["Kitbash3D - Blender/","Kitbash3D - Blender/Native/","Kitbash3D - Blender/Native/kb3d_metadata.json","Kitbash3D - Blender/Native/kb3d_oasis-native.blend","Kitbash3D - Blender/Native/README.txt"];

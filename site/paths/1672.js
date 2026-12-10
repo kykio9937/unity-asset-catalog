@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1672]=["Assets/UnityAuthViewController/Demo/Prefabs/Button.prefab","Assets/UnityAuthViewController/Demo/Prefabs/UnityAuthViewControllerDemo.prefab","Assets/UnityAuthViewController/Demo/Prefabs/Header.prefab","Assets/UnityAuthViewController/Demo/Scenes/UnityAuthViewControllerDemo.unity"];

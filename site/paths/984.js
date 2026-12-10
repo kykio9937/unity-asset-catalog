@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[984]=["Assets/FronkonGames/Retro/Pixelator/Demo/Material/Green.mat","Assets/FronkonGames/Retro/Pixelator/Demo/Material/Blue.mat","Assets/FronkonGames/Retro/Pixelator/Demo/Material/Red.mat","Assets/FronkonGames/Retro/Pixelator/Demo/Pixelator_Demo.unity"];

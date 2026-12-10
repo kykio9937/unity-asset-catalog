@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1228]=["Assets/Offroad_Truck3_Install/Scene/OffRoad_Sample.unity"];

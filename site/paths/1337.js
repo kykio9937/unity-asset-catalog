@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1337]=["Packages/com.distantlands.cozy.link/Editor/Resources/Icons/Modules/Link.png"];

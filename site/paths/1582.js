@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1582]=["Assets/InspectorLoom/Editor/Resources/BannerLoom.png","Assets/InspectorLoom/Editor/Resources/BannerAbout.png"];

@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1070]=["Assets/KINEMATION/KAnimationCore/Icons/KComponent_Icon.png","Assets/KINEMATION/KAnimationCore/Icons/KAsset_Icon.png"];

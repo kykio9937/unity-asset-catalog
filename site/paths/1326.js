@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1326]=["Assets/Blink/Spark/Plugins/Professions/Editor/Icons/ProfessionsIcon.png","Assets/Blink/Spark/Plugins/Professions/Runtime/UI Prefabs/ProfessionSlot.prefab","Assets/Blink/Spark/Plugins/Professions/Runtime/UI Prefabs/ProfessionsPanel.prefab"];

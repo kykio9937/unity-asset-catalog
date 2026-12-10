@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1370]=["Assets/Undertone/Demos/Textures/UndertoneBackground.png","Assets/Undertone/Demos/Textures/UndertoneLogo.png","Assets/Undertone/Demos/Textures/RealtimeTranscription.png","Assets/Undertone/Demos/Textures/PushToRecord.png","Assets/Undertone/Demos/Realtime transcription.unity","Assets/Undertone/Demos/Push to record.unity"];

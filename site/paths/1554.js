@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1554]=["Assets/Plugins/Sirenix/Odin Inspector/Assets/Editor/SdfIconAtlas.png"];

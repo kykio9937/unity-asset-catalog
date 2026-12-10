@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1682]=["Assets/PluginMaster/PlayModeSave/Editor/Resources/Cancel.png","Assets/PluginMaster/PlayModeSave/Editor/Resources/Save.png"];

@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1371]=["Assets/AmplifyImpostors/Plugins/EditorResources/Textures/About.png","Assets/AmplifyImpostors/Plugins/EditorResources/Textures/Icon64.png","Assets/AmplifyImpostors/Plugins/EditorResources/Textures/TransparentPixel.png"];

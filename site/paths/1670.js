@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1670]=["Assets/QuangPhan/Demo.unity"];

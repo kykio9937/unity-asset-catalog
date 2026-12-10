@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1698]=["Packages/io.continis.super-scenes/UI/Icons/WelcomeWindowBanner.jpg","Packages/io.continis.super-scenes/UI/Icons/Menu.png","Packages/io.continis.super-scenes/UI/Icons/InspectorIcon.png","Packages/io.continis.super-scenes/UI/Icons/HierarchyIcon.png","Packages/io.continis.super-scenes/UI/Icons/d_HierarchyIcon.png"];

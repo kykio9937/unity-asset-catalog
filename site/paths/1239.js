@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1239]=["Assets/MFPS/Import/corner-overlay.png","Assets/MFPS/Import/check.png","Assets/MFPS/Import/btn-1.png","Assets/MFPS/Import/btn-2.png","Assets/MFPS/Import/mfps-logo.png"];

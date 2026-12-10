@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1159]=["Assets/UIToolkitScriptComponents/Examples/Resources/Sky.png","Assets/UIToolkitScriptComponents/Examples/UIToolkitScriptComponentsDemo.unity"];

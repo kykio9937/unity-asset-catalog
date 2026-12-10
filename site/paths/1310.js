@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1310]=["Assets/Arawn/AutoOrbitCamera/Editor/Icons/orbitCamPreset.png","Assets/Arawn/AutoOrbitCamera/DemoScene.unity"];

@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1071]=["Assets/Gathering & Tools Animation/Assets/Characters/Armature.fbx","Assets/Gathering & Tools Animation/Assets/Prefabs/Armature.prefab","Assets/Gathering & Tools Animation/Assets/Scene/Gathering & Tools Animation.unity"];

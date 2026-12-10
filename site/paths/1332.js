@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1332]=["Assets/Blink/Spark/Plugins/ItemBar/Editor/Icons/ItemBarIcon.png"];

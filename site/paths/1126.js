@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1126]=["Assets/SimpleEmojiTMP/Editor/Source/sheet_apple_64.png","Assets/SimpleEmojiTMP/Editor/Source/sheet_google_64.png","Assets/SimpleEmojiTMP/Editor/Source/sheet_apple_32.png","Assets/SimpleEmojiTMP/EmojiTMP.png","Assets/SimpleEmojiTMP/Editor/Source/sheet_google_32.png","Assets/SimpleEmojiTMP/Example/Example.unity"];

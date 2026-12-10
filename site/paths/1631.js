@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1631]=["Assets/Kamgam/ConcaveTrigger/Examples/Models/Arm.fbx","Assets/Kamgam/ConcaveTrigger/Examples/Prefabs/Arm.prefab","Assets/Kamgam/ConcaveTrigger/Examples/Models/Cloud.mesh","Assets/Kamgam/ConcaveTrigger/Examples/Prefabs/Cloud.prefab","Assets/Kamgam/ConcaveTrigger/Examples/ConcaveTriggerDemo.unity"];

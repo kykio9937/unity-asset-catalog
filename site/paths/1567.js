@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[1567]=["Assets/RichNotifications/Demo/Sprites/banner.png","Assets/RichNotifications/Demo/Sprites/small_ico.png","Assets/RichNotifications/Demo/demo.unity"];

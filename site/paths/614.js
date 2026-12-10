@@ -1,0 +1,1 @@
+window.RESOURCE_PATHS[614]=["Packages/com.ma.flora.package-manager/Editor/Icons/Flora.png"];
